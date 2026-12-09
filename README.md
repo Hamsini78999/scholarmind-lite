@@ -1,5 +1,7 @@
 # 📚 ScholarMind Lite: Multi-Agent Research Assistant
 
+![Demo](demo.png)
+
 A multi-agent LLM system built with **LangGraph** that answers research questions from arXiv papers, with citations checked by a **Verifier agent**.
 
 ## Architecture
