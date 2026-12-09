@@ -1,0 +1,4 @@
+question,first_draft_passed,final_passed,verifier_runs,sources,seconds
+How do recent methods reduce hallucination in large language models?,True,True,1,9,19.1
+What are the main approaches to retrieval-augmented generation?,True,True,1,9,27.5
+How is LoRA used for parameter-efficient fine-tuning?,True,True,1,9,25.3
